@@ -1,0 +1,112 @@
+[
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "expected_min": 180.0,
+    "expected_max": 340.0,
+    "actual_min": 183.004929,
+    "actual_max": 320.097534,
+    "status": "PASS"
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "expected_min": -0.001,
+    "expected_max": 0.045,
+    "actual_min": -0.00013,
+    "actual_max": 0.025815,
+    "status": "PASS"
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "expected_min": -200.0,
+    "expected_max": 200.0,
+    "actual_min": -64.238358,
+    "actual_max": 122.360306,
+    "status": "PASS"
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "expected_min": -200.0,
+    "expected_max": 200.0,
+    "actual_min": -79.995789,
+    "actual_max": 90.743469,
+    "status": "PASS"
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "expected_min": -10000,
+    "expected_max": 700000,
+    "actual_min": -5777.03125,
+    "actual_max": 204266.5625,
+    "status": "PASS"
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "expected_min": -100.0,
+    "expected_max": 100.0,
+    "actual_min": -18.458603,
+    "actual_max": 8.835094,
+    "status": "PASS"
+  },
+  {
+    "variable": "tp",
+    "label": "Total Precipitation",
+    "units": "m",
+    "expected_min": -1e-05,
+    "expected_max": 1.0,
+    "actual_min": 0.0,
+    "actual_max": 0.048879,
+    "status": "PASS"
+  },
+  {
+    "variable": "t2m",
+    "label": "2m Temperature",
+    "units": "K",
+    "expected_min": 180.0,
+    "expected_max": 340.0,
+    "actual_min": 219.746765,
+    "actual_max": 318.64566,
+    "status": "PASS"
+  },
+  {
+    "variable": "u10",
+    "label": "10m U Wind",
+    "units": "m/s",
+    "expected_min": -150.0,
+    "expected_max": 150.0,
+    "actual_min": -31.127731,
+    "actual_max": 30.552551,
+    "status": "PASS"
+  },
+  {
+    "variable": "v10",
+    "label": "10m V Wind",
+    "units": "m/s",
+    "expected_min": -150.0,
+    "expected_max": 150.0,
+    "actual_min": -27.602966,
+    "actual_max": 27.195374,
+    "status": "PASS"
+  },
+  {
+    "variable": "msl",
+    "label": "MSL Pressure",
+    "units": "Pa",
+    "expected_min": 80000,
+    "expected_max": 110000,
+    "actual_min": 92931.625,
+    "actual_max": 106626.0,
+    "status": "PASS"
+  }
+]

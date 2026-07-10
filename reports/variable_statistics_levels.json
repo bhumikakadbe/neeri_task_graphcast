@@ -1,0 +1,782 @@
+[
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 1000,
+    "min": 225.024734,
+    "max": 320.097534,
+    "mean": 267.693359,
+    "std": 20.549088
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 925,
+    "min": 229.233047,
+    "max": 315.395386,
+    "mean": 265.666168,
+    "std": 18.319288
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 850,
+    "min": 231.838104,
+    "max": 310.042145,
+    "mean": 264.351654,
+    "std": 17.181324
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 700,
+    "min": 230.058487,
+    "max": 297.775574,
+    "mean": 259.227966,
+    "std": 15.972527
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 600,
+    "min": 225.735718,
+    "max": 288.332703,
+    "mean": 257.705902,
+    "std": 13.583532
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 500,
+    "min": 220.266434,
+    "max": 278.116211,
+    "mean": 254.605194,
+    "std": 13.134466
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 400,
+    "min": 214.688446,
+    "max": 268.424561,
+    "mean": 250.940582,
+    "std": 15.39384
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 300,
+    "min": 202.593857,
+    "max": 255.301514,
+    "mean": 241.286728,
+    "std": 16.337797
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 250,
+    "min": 196.282806,
+    "max": 244.733444,
+    "mean": 235.803955,
+    "std": 15.250329
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 200,
+    "min": 194.125946,
+    "max": 236.328552,
+    "mean": 227.57515,
+    "std": 11.427045
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 150,
+    "min": 188.263824,
+    "max": 234.595581,
+    "mean": 225.933365,
+    "std": 14.713992
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 100,
+    "min": 183.004929,
+    "max": 236.435806,
+    "mean": 220.383911,
+    "std": 17.670658
+  },
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "level_hPa": 50,
+    "min": 183.030685,
+    "max": 241.66983,
+    "mean": 223.151443,
+    "std": 16.910021
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 1000,
+    "min": 2.4e-05,
+    "max": 0.025815,
+    "mean": 0.006654,
+    "std": 0.006061
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 925,
+    "min": 1e-06,
+    "max": 0.022285,
+    "mean": 0.005781,
+    "std": 0.005275
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 850,
+    "min": 0.0,
+    "max": 0.020828,
+    "mean": 0.004326,
+    "std": 0.004256
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 700,
+    "min": 0.0,
+    "max": 0.015484,
+    "mean": 0.002326,
+    "std": 0.00267
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 600,
+    "min": 0.0,
+    "max": 0.013261,
+    "mean": 0.001482,
+    "std": 0.001839
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 500,
+    "min": -2e-06,
+    "max": 0.008473,
+    "mean": 0.000839,
+    "std": 0.001129
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 400,
+    "min": -0.00013,
+    "max": 0.005324,
+    "mean": 0.000386,
+    "std": 0.000545
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 300,
+    "min": -4.5e-05,
+    "max": 0.002113,
+    "mean": 0.000131,
+    "std": 0.000185
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 250,
+    "min": -6.1e-05,
+    "max": 0.000943,
+    "mean": 5.9e-05,
+    "std": 8.3e-05
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 200,
+    "min": -1.9e-05,
+    "max": 0.000294,
+    "mean": 2.1e-05,
+    "std": 2.6e-05
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 150,
+    "min": -6e-06,
+    "max": 4.8e-05,
+    "mean": 6e-06,
+    "std": 4e-06
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 100,
+    "min": -0.0,
+    "max": 1.2e-05,
+    "mean": 3e-06,
+    "std": 0.0
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "level_hPa": 50,
+    "min": 1e-06,
+    "max": 3e-06,
+    "mean": 3e-06,
+    "std": 0.0
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 1000,
+    "min": -30.915497,
+    "max": 30.500061,
+    "mean": 0.191664,
+    "std": 6.105464
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 925,
+    "min": -54.501312,
+    "max": 48.340149,
+    "mean": 0.83905,
+    "std": 7.995574
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 850,
+    "min": -50.891754,
+    "max": 60.151093,
+    "mean": 1.687924,
+    "std": 8.287522
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 700,
+    "min": -50.885605,
+    "max": 63.445343,
+    "mean": 3.864981,
+    "std": 9.429698
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 600,
+    "min": -45.967209,
+    "max": 72.617935,
+    "mean": 5.46144,
+    "std": 10.840919
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 500,
+    "min": -51.263779,
+    "max": 86.05896,
+    "mean": 7.30986,
+    "std": 12.80287
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 400,
+    "min": -59.716904,
+    "max": 104.455872,
+    "mean": 9.699591,
+    "std": 15.398701
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 300,
+    "min": -64.238358,
+    "max": 118.356308,
+    "mean": 12.94628,
+    "std": 18.343592
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 250,
+    "min": -63.69455,
+    "max": 122.360306,
+    "mean": 14.596219,
+    "std": 19.325106
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 200,
+    "min": -56.546783,
+    "max": 111.818512,
+    "mean": 15.635965,
+    "std": 19.090532
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 150,
+    "min": -42.744324,
+    "max": 99.041275,
+    "mean": 15.254214,
+    "std": 17.043089
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 100,
+    "min": -43.49649,
+    "max": 74.169312,
+    "mean": 11.991397,
+    "std": 13.225402
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "level_hPa": 50,
+    "min": -29.693192,
+    "max": 64.964676,
+    "mean": 6.956265,
+    "std": 12.125705
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 1000,
+    "min": -28.536926,
+    "max": 27.00676,
+    "mean": -0.278094,
+    "std": 5.116924
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 925,
+    "min": -51.75119,
+    "max": 48.830017,
+    "mean": -0.267044,
+    "std": 6.320875
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 850,
+    "min": -53.117996,
+    "max": 50.267914,
+    "mean": -0.1692,
+    "std": 6.177285
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 700,
+    "min": -50.191635,
+    "max": 49.44841,
+    "mean": -0.006588,
+    "std": 6.84837
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 600,
+    "min": -49.146561,
+    "max": 52.077423,
+    "mean": 0.010964,
+    "std": 7.814847
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 500,
+    "min": -58.3134,
+    "max": 64.088974,
+    "mean": 0.0276,
+    "std": 9.282242
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 400,
+    "min": -68.066055,
+    "max": 69.975388,
+    "mean": 0.00388,
+    "std": 11.419041
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 300,
+    "min": -76.452652,
+    "max": 88.845856,
+    "mean": 0.057331,
+    "std": 13.560157
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 250,
+    "min": -79.995789,
+    "max": 90.743469,
+    "mean": 0.277554,
+    "std": 13.736821
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 200,
+    "min": -74.149384,
+    "max": 82.386368,
+    "mean": 0.403879,
+    "std": 12.507891
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 150,
+    "min": -61.451691,
+    "max": 59.717148,
+    "mean": 0.276675,
+    "std": 10.423643
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 100,
+    "min": -42.933853,
+    "max": 45.516403,
+    "mean": 0.106285,
+    "std": 8.425747
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "level_hPa": 50,
+    "min": -55.226761,
+    "max": 59.287079,
+    "mean": 0.025446,
+    "std": 8.416462
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 1000,
+    "min": -5777.03125,
+    "max": 4715.623047,
+    "mean": 722.497742,
+    "std": 1161.179688
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 925,
+    "min": 362.618408,
+    "max": 10426.162109,
+    "mean": 7065.273926,
+    "std": 1273.336426
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 850,
+    "min": 6937.03125,
+    "max": 16867.269531,
+    "mean": 14053.499023,
+    "std": 1518.941162
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 700,
+    "min": 21720.074219,
+    "max": 32107.898438,
+    "mean": 30581.193359,
+    "std": 2714.121582
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 600,
+    "min": 33176.820312,
+    "max": 44300.300781,
+    "mean": 39420.894531,
+    "std": 2857.455322
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 500,
+    "min": 45869.824219,
+    "max": 58584.8125,
+    "mean": 57190.246094,
+    "std": 4557.511719
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 400,
+    "min": 60276.964844,
+    "max": 75425.4375,
+    "mean": 67758.054688,
+    "std": 4575.141113
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 300,
+    "min": 78693.1875,
+    "max": 96105.75,
+    "mean": 85844.882812,
+    "std": 6056.022949
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 250,
+    "min": 90205.875,
+    "max": 108627.1875,
+    "mean": 101332.984375,
+    "std": 5456.874023
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 200,
+    "min": 104163.25,
+    "max": 123348.1875,
+    "mean": 121456.710938,
+    "std": 8408.176758
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 150,
+    "min": 121666.9375,
+    "max": 141271.9375,
+    "mean": 131803.125,
+    "std": 5749.677246
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 100,
+    "min": 145085.0,
+    "max": 164516.0625,
+    "mean": 143698.796875,
+    "std": 14933.900391
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "level_hPa": 50,
+    "min": 183719.5625,
+    "max": 204266.5625,
+    "mean": 209522.03125,
+    "std": 11447.554688
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 1000,
+    "min": -2.98145,
+    "max": 4.7119,
+    "mean": 0.019898,
+    "std": 0.127343
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 925,
+    "min": -4.885877,
+    "max": 5.024839,
+    "mean": 0.015788,
+    "std": 0.195958
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 850,
+    "min": -9.252755,
+    "max": 8.332643,
+    "mean": 0.009866,
+    "std": 0.233929
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 700,
+    "min": -13.899771,
+    "max": 8.835094,
+    "mean": 0.002711,
+    "std": 0.239335
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 600,
+    "min": -15.748133,
+    "max": 7.860693,
+    "mean": 0.001461,
+    "std": 0.235602
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 500,
+    "min": -18.458603,
+    "max": 5.880382,
+    "mean": 0.001201,
+    "std": 0.224159
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 400,
+    "min": -18.091415,
+    "max": 5.442849,
+    "mean": 0.000794,
+    "std": 0.1994
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 300,
+    "min": -14.325277,
+    "max": 3.493254,
+    "mean": 0.000385,
+    "std": 0.151685
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 250,
+    "min": -11.880701,
+    "max": 2.977202,
+    "mean": 0.000302,
+    "std": 0.120406
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 200,
+    "min": -10.346078,
+    "max": 1.960669,
+    "mean": 0.000228,
+    "std": 0.087787
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 150,
+    "min": -7.756575,
+    "max": 1.411557,
+    "mean": 0.000186,
+    "std": 0.056207
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 100,
+    "min": -2.96741,
+    "max": 1.274075,
+    "mean": 6.9e-05,
+    "std": 0.028636
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "level_hPa": 50,
+    "min": -0.507358,
+    "max": 0.604044,
+    "mean": -2.9e-05,
+    "std": 0.012705
+  }
+]

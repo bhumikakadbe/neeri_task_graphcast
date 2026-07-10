@@ -1,0 +1,123 @@
+[
+  {
+    "variable": "t",
+    "label": "Temperature",
+    "units": "K",
+    "source": "pressure",
+    "min": 183.004929,
+    "max": 320.097534,
+    "mean": 243.039842,
+    "std": 28.685104,
+    "nan_count": 0
+  },
+  {
+    "variable": "q",
+    "label": "Specific Humidity",
+    "units": "kg/kg",
+    "source": "pressure",
+    "min": -0.00013,
+    "max": 0.025815,
+    "mean": 0.001711,
+    "std": 0.003554,
+    "nan_count": 0
+  },
+  {
+    "variable": "u",
+    "label": "U Wind",
+    "units": "m/s",
+    "source": "pressure",
+    "min": -64.238358,
+    "max": 122.360306,
+    "mean": 8.186627,
+    "std": 14.844338,
+    "nan_count": 0
+  },
+  {
+    "variable": "v",
+    "label": "V Wind",
+    "units": "m/s",
+    "source": "pressure",
+    "min": -79.995789,
+    "max": 90.743469,
+    "mean": 0.036048,
+    "std": 9.710088,
+    "nan_count": 0
+  },
+  {
+    "variable": "z",
+    "label": "Geopotential",
+    "units": "m\u00b2/s\u00b2",
+    "source": "pressure",
+    "min": -5777.03125,
+    "max": 204266.5625,
+    "mean": 77721.017706,
+    "std": 59472.707901,
+    "nan_count": 0
+  },
+  {
+    "variable": "w",
+    "label": "Vertical Velocity",
+    "units": "Pa/s",
+    "source": "pressure",
+    "min": -18.458603,
+    "max": 8.835094,
+    "mean": 0.004068,
+    "std": 0.168449,
+    "nan_count": 0
+  },
+  {
+    "variable": "tp",
+    "label": "Total Precipitation",
+    "units": "m",
+    "source": "surface",
+    "min": 0.0,
+    "max": 0.048879,
+    "mean": 0.0001,
+    "std": 0.000439,
+    "nan_count": 0
+  },
+  {
+    "variable": "t2m",
+    "label": "2m Temperature",
+    "units": "K",
+    "source": "surface",
+    "min": 219.746765,
+    "max": 318.64566,
+    "mean": 277.524489,
+    "std": 19.846852,
+    "nan_count": 0
+  },
+  {
+    "variable": "u10",
+    "label": "10m U Wind",
+    "units": "m/s",
+    "source": "surface",
+    "min": -31.127731,
+    "max": 30.552551,
+    "mean": 0.169684,
+    "std": 5.501961,
+    "nan_count": 0
+  },
+  {
+    "variable": "v10",
+    "label": "10m V Wind",
+    "units": "m/s",
+    "source": "surface",
+    "min": -27.602966,
+    "max": 27.195374,
+    "mean": -0.24312,
+    "std": 4.568896,
+    "nan_count": 0
+  },
+  {
+    "variable": "msl",
+    "label": "MSL Pressure",
+    "units": "Pa",
+    "source": "surface",
+    "min": 92931.625,
+    "max": 106626.0,
+    "mean": 100927.604774,
+    "std": 1474.821942,
+    "nan_count": 0
+  }
+]
